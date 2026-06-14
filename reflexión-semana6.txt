@@ -1,0 +1,5 @@
+¿Por qué es importante que las plataformas tecnológicas puedan recibir 
+reportes o información enviada por los ciudadanos de forma estructurada?
+Es importante porque permite organizar, almacenar y procesar la información 
+de manera eficiente, facilitando el seguimiento de los reportes ciudadanos y 
+la toma de decisiones por parte de las autoridades.

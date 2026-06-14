@@ -1,0 +1,4 @@
+{
+  "tipo": "Acumulación de basura.",
+  "descripcion": "Hay acumulación de basura en el parque principal. Se requiere recolección urgente para evitar malos olores y proliferación de insectos."
+}

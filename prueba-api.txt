@@ -1,0 +1,7 @@
+La respuesta que me devuelve el servidor es la siguiente:
+
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
